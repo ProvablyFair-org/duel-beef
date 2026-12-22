@@ -1,6 +1,6 @@
 # Duel Beef — Consolidated Audit Overview
 
-**Audit ID:** PF-2026-DL06 · **Auditor:** ProvablyFair.org · **Release:** `v1.2.2` · **Framework:** 1.1
+**Audit ID:** PF-2026-DL06 · **Auditor:** ProvablyFair.org · **Release:** `v1.2.3` · **Framework:** 1.1
 
 Game: Beef (Cross-Road) on [Duel.com](https://duel.com). Audit date: April 2026. Capture window across both data files: `2026-04-16T18:49:34.137Z` to `2026-04-21T15:54:58.815Z`. Original publication: 4 June 2026. Runtime: Node 22.x (`package.json` `engines`, `.nvmrc`). Audit report: https://audit.provablyfair.org/casino/duel/games/beef/overview. This overview consolidates the package documentation. The machine-readable release identity remains in [RELEASE-MANIFEST.json](RELEASE-MANIFEST.json).
 
@@ -692,6 +692,7 @@ What does not need changing: the RNG algorithm (backward Fisher-Yates with HMAC-
 | `v1.2.0` | The RNG rebuilt from a written specification instead of following Duel's code; Duel's code kept as a second check. Below, "21 October 2026" and "20 October 2026". | unchanged |
 | `v1.2.1` | Errata: adds `.gitattributes` (`* -text`) so a Windows git clone keeps every file byte-identical; no audit content changed. | unchanged |
 | `v1.2.2` | Wording errata: internal references removed; no change to data, code paths or results. | unchanged |
+| `v1.2.3` | Wording errata: internal references removed from the descriptive strings written into `outputs/verification-results.json`, which was re-emitted with `PF_EMIT=1 npm run verify`; one comment in the runner `verifier-parity/operator/run-operator-verifier.cjs` was reworded with them and the runner re-pinned; no change to data, checks, figures or results. | unchanged |
 
 ### 21 October 2026 — final QA corrections (v1.2.0)
 

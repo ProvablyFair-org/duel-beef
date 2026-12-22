@@ -253,7 +253,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
         + 'binomial p-values recomputed; FAIL/FLAG rule on the recomputed figures, every verdict-moving rule a count tested '
         + 'against the 121 seeds, with its false-alarm rate on a fair game computed and printed (rule model and exact '
         + 'discrete window sizes) and refused if over 5% for a FLAG or 1% for a FAIL. Until 2026-10-06 '
-        + 'Pass 2 and this replay scored the rotating tile nonce % 20, which is not Beef\'s first-step rule (Mike\'s '
+        + 'Pass 2 and this replay scored the rotating tile nonce % 20, which is not Beef\'s first-step rule (found in '
         + 'review, 6 Oct 2026). Seeds off in both windows at p < 0.05 are scored as a count, P(K >= k | Binomial(121, '
         + '0.05 × 0.05)): FLAG at k >= 2, FAIL at k >= 3 (a per-seed rule would false-alarm about 26% of fair games at '
         + '121 seeds); the 1 such seed is disclosed as an observation. PARTIAL: the board is a fixed difficulty 2 '
@@ -334,7 +334,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
     claims: [{
       id: 'BEEF-22', coverage: 'full',
       note: 'added 2026-09-26, informational (a deviation is INFO — reported, never counted, verdict unchanged; profile '
-        + 'policy INFORMATIONAL, Mike 2026-09-29): death-point positions of all 6,450 rounds per difficulty against '
+        + 'policy INFORMATIONAL, adopted 2026-09-29): death-point positions of all 6,450 rounds per difficulty against '
         + 'the uniform 20-tile lattice (Pearson × 19/(20 − m), the without-replacement correction, vs χ²(19)) and win rates '
         + 'of the 4 primary difficulties (P = (20 − m)/20) and the 4 Phase E sub-phases (P = C(20−m,k)/C(20,k) at target_k) '
         + 'against the binomial (two-sided exact); 12 tests at Bonferroni 0.01/12. Measured: all 12 above the bound; the '
@@ -369,7 +369,7 @@ export const PACKAGE_CHECKS: Array<{ id: string; artifact: string; coverage: Cov
       + 'games/beef/ALGORITHM.md), by an implementer who never opened Duel\'s code; Duel\'s published Verify-tab code is run as a '
       + 'second check, not used as the source. Through v1.1.0 src/rng.ts followed that code step for step and cited 17 of its lines '
       + '(OPERATOR_SOURCE_CITES); that code and the citation table are gone. CLOSED 2026-09-26 (was partial: Duel\'s Beef Verify-tab code was not in the workspace). Duel\'s own Beef Verify-tab code, '
-      + 'pasted by Paulo from duel.com Verify tab 2026-09-26, is vendored verbatim at evidence/verify-tab/duel-verify-tab-beef-2026-09-26.js '
+      + 'pasted by ProvablyFair.org from duel.com Verify tab 2026-09-26, is vendored verbatim at evidence/verify-tab/duel-verify-tab-beef-2026-09-26.js '
       + '(E06, SHA-256 43ba4dfb…, never edited) and pinned with its runner in src/operator-verifier.ts. The asserts, each met: (1) "unit '
       + 'tests reproduce at least one captured bet … against the operator\'s published algorithm" — the Second check block in '
       + 'tests/beef/BeefTests.ts EXECUTES the pinned file with only its five "User input values" filled in (gridSize 20, deathPointsCount '
